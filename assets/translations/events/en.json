@@ -1,0 +1,17 @@
+{
+  "event_live": "Live now",
+  "event_upcoming": "Upcoming",
+  "event_egp": "EGP",
+  "event_double_points": "Double Points",
+  "event_triple_points": "Triple Points",
+  "event_bonus_cashback": "Bonus Cashback",
+  "event_flash_sale": "Flash Sale",
+  "event_participants": "Participants",
+  "event_active_badge": "Active Event",
+  "event_applied": "Event applied",
+  "cart_events_title": "Active events",
+  "invoice_event_discount": "Event discount",
+  "invoice_event_points": "Event points bonus",
+  "invoice_event_cashback": "Event cashback bonus",
+  "order_event": "Event"
+}

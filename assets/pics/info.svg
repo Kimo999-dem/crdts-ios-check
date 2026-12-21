@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <title>personal-info__معلوماتي</title>
+  <g id="personal-info">
+    <g id="visual-person-1143">
+      <ellipse cx="60" cy="107" rx="40" ry="5" fill="#151512" opacity=".07"/>
+      <rect x="16" y="20" width="87" height="80" rx="18" fill="#FFE133"/>
+      <circle cx="59" cy="44" r="16" fill="#151512"/>
+      <path d="M32 88v-5a27 27 0 0 1 54 0v5Z" fill="#F75C0A"/>
+      <path d="m87 12 15 15-27 27-16 2 2-16Z" fill="#FFFFFF" stroke="#151512" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

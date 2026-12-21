@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <title>logout__تسجيل-الخروج</title>
+  <g id="logout">
+    <g id="visual-logout-1421">
+      <rect x="15" y="19" width="49" height="82" rx="11" fill="#FCE8E8"/>
+      <path d="M27 33h22v55H27" fill="none" stroke="#DC5158" stroke-width="5" stroke-linecap="round"/>
+      <path d="M54 60h49m-17-17 17 17-17 17" fill="none" stroke="#DC5158" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

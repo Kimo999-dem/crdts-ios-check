@@ -1,0 +1,18 @@
+{
+  "profile_title": "إكمال الملف الشخصي",
+  "full_name": "الاسم الكامل",
+  "full_name_hint": "أدخل اسمك الكامل",
+  "phone": "رقم الهاتف",
+  "phone_hint": "مثال: 01012345678",
+  "address": "العنوان",
+  "address_hint": "اكتب العنوان أو اضغط على الموقع للتحديد",
+  "use_current_location": "استخدام الموقع الحالي",
+  "pick_on_map": "اختر من الخريطة",
+  "governorate": "المحافظة",
+  "country": "الدولة",
+  "pick_location": "اختر الموقع",
+  "confirm": "تأكيد",
+  "save_profile": "حفظ الملف الشخصي",
+  "house_number_hint": "رقم البيت (اختياري)",
+  "landmark_hint": "مكان مميز قريب (اختياري)"
+}

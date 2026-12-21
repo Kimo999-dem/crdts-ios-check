@@ -1,0 +1,17 @@
+{
+  "event_live": "متاح الآن",
+  "event_upcoming": "قادم",
+  "event_egp": "جنيه",
+  "event_double_points": "نقاط مضاعفة",
+  "event_triple_points": "نقاط ثلاثية",
+  "event_bonus_cashback": "كاشباك إضافي",
+  "event_flash_sale": "تخفيض خاطف",
+  "event_participants": "المشاركون",
+  "event_active_badge": "حدث نشط",
+  "event_applied": "تم تطبيق الحدث",
+  "cart_events_title": "الأحداث النشطة",
+  "invoice_event_discount": "خصم الحدث",
+  "invoice_event_points": "مكافأة نقاط الحدث",
+  "invoice_event_cashback": "مكافأة كاشباك الحدث",
+  "order_event": "الحدث"
+}

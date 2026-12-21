@@ -1,0 +1,23 @@
+{
+  "offer_details_title": "Offer Details",
+  "offer_included_products": "Included Products",
+  "offer_chosen_count": "{chosen} of {total} selected",
+  "offer_select_all": "Select all",
+  "offer_clear_all": "Clear all",
+  "offer_pick_at_least_one": "Pick at least one product",
+  "offer_details_title": "Offer Details",
+  "offer_add_to_cart": "Add offer to cart",
+  "offer_added_to_cart": "Offer added to cart",
+  "offer_shop_now": "Shop now",
+  "offer_general_title": "Store-wide offer",
+  "offer_general_note": "This offer is applied automatically at checkout on your whole order.",
+  "offer_min_purchase": "Minimum purchase",
+  "offer_valid_until": "Valid until",
+  "offer_type_percentage": "Percentage",
+  "offer_type_fixed": "Fixed amount",
+  "offer_type_buy_x_get_y": "Buy X Get Y",
+  "offer_no_products": "No specific products for this offer",
+  "offer_view_cart": "View cart",
+  "offer_different_store": "Your cart contains items from another store",
+  "offer_products_count": "This offer includes {count} products"
+}

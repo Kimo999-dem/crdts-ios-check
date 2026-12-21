@@ -1,0 +1,23 @@
+{
+  "offer_details_title": "تفاصيل العرض",
+  "offer_included_products": "المنتجات المشمولة",
+  "offer_chosen_count": "اخترت {chosen} من {total}",
+  "offer_select_all": "اختر الكل",
+  "offer_clear_all": "ألغِ الكل",
+  "offer_pick_at_least_one": "اختر منتج واحد على الأقل",
+  "offer_details_title": "تفاصيل العرض",
+  "offer_add_to_cart": "أضف العرض إلى السلة",
+  "offer_added_to_cart": "تمت إضافة العرض إلى السلة",
+  "offer_shop_now": "تسوق الآن",
+  "offer_general_title": "عرض عام على المتجر",
+  "offer_general_note": "يُطبق هذا العرض تلقائياً عند الدفع على كامل طلبك.",
+  "offer_min_purchase": "حد أدنى للشراء",
+  "offer_valid_until": "صالح حتى",
+  "offer_type_percentage": "نسبة مئوية",
+  "offer_type_fixed": "مبلغ ثابت",
+  "offer_type_buy_x_get_y": "اشتري واحصل",
+  "offer_no_products": "لا توجد منتجات محددة لهذا العرض",
+  "offer_view_cart": "عرض السلة",
+  "offer_different_store": "السلة تحتوي على منتجات من متجر آخر",
+  "offer_products_count": "يضم هذا العرض {count} منتج"
+}

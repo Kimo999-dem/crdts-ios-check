@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <title>addresses__العناوين</title>
+  <g id="addresses">
+    <g id="visual-pin-1233">
+      <ellipse cx="60" cy="106" rx="41" ry="6" fill="#151512" opacity=".07"/>
+      <path d="m9 54 33-12 31 12 34-12v55l-34 12-31-12-33 12Z" fill="#FFE133"/>
+      <path d="M42 42v55m31-43v55" stroke="#FFFFFF" stroke-width="3"/>
+      <path d="M61 9c-18 0-30 13-30 29 0 20 30 47 30 47s30-27 30-47C91 22 79 9 61 9Z" fill="#F75C0A"/>
+      <circle cx="61" cy="37" r="11" fill="#FFF5D3"/>
+    </g>
+  </g>
+</svg>

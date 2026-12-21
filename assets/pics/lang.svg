@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <title>language__اللغة</title>
+  <g id="language">
+    <g id="visual-language-1331">
+      <ellipse cx="60" cy="106" rx="40" ry="6" fill="#151512" opacity=".07"/>
+      <circle cx="59" cy="58" r="42" fill="#FFE133"/>
+      <ellipse cx="59" cy="58" rx="18" ry="40" fill="none" stroke="#151512" stroke-width="3"/>
+      <path d="M18 57h81M23 38h72M23 78h72" stroke="#151512" stroke-width="3"/>
+      <path d="M77 7h31v27l-9-6H77Z" fill="#F75C0A"/>
+    </g>
+  </g>
+</svg>
